@@ -94,17 +94,7 @@ p { margin: 0 0 1em; }
 .hero-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3rem; align-items: center; }
 .hero h1 em { font-style: normal; color: var(--accent); display: block; }
 .hero-visual { margin: 0; }
-/* Variante «kreise»: Mensch, Business, Technologie */
-.kreise svg { width: 100%; max-width: 440px; margin-inline: auto; display: block; overflow: visible; }
-.kreise .k { fill: none; stroke-width: 4; }
-.kreise .k1 { stroke: var(--navy); }
-.kreise .k2 { stroke: var(--accent); }
-.kreise .k3 { stroke: var(--blue); }
-.kreise text { font-family: var(--font); text-anchor: middle; }
-.kreise .kl { font-size: 13px; font-weight: 600; letter-spacing: .2em; fill: var(--muted); }
-.kreise .kcore { fill: #fff; stroke: var(--navy); stroke-width: 2; }
-.kreise .kc { font-size: 21px; font-weight: 700; fill: var(--navy); letter-spacing: .06em; }
-/* Variante «fab»: Bildmarke mit Auflösung */
+/* Hero: Bildmarke FAB mit Auflösung */
 .fab { display: flex; flex-direction: column; align-items: center; gap: 2rem; }
 .fab img { width: 100%; max-width: 380px; }
 .fab-legend { list-style: none; margin: 0; padding: 0; display: flex; gap: 2.2rem; }
@@ -195,7 +185,6 @@ p { margin: 0 0 1em; }
 /* Responsive */
 @media (max-width: 900px) {
   .hero-grid, .about, .contact-inner { grid-template-columns: 1fr; }
-  .kreise svg { max-width: 320px; }
   .fab img { max-width: 280px; }
   .stats, .offer, .audience { grid-template-columns: 1fr; }
   .figure-label { min-height: 0; }
