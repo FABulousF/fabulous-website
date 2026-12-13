@@ -36,7 +36,7 @@
       setTimeout(function () { if (!d.classList.contains("anim-ready")) d.classList.remove("anim"); }, 3000);
     })(document.documentElement);
   </script>
-  <link rel="stylesheet" href="/assets/css/style.css?v=e9d5e38">
+  <link rel="stylesheet" href="/assets/css/style.css?v=74f09b4">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"FABulous GmbH","url":"https://fabulous-consulting.ch","email":"flurina@fabulous-consulting.ch","telephone":"+41 77 459 26 56",
    "address":{"@type":"PostalAddress","streetAddress":"Lorrainestrasse 63","postalCode":"3014","addressLocality":"Bern","addressCountry":"CH"},
@@ -83,27 +83,30 @@
         </defs>
         <circle class="impuls" cx="280" cy="220" r="30" fill="none" stroke="#4FA8D8" stroke-width="1.5" opacity="0"/>
         <circle class="k k-o" data-k="o" pathLength="1" fill="none" stroke="#4FA8D8" stroke-opacity=".55" stroke-width="2" cx="280" cy="220" r="165"/>
-        <g class="trabant" aria-hidden="true"><circle cx="280" cy="55" r="5" fill="#0C6FA8"/></g>
         <circle class="mitte" fill="#E6F1FB" cx="338" cy="220" r="90" clip-path="url(#clip-m)"/>
         <circle class="k k-m" data-k="m" pathLength="1" fill="none" stroke="#0A2C5C" stroke-width="4" cx="222" cy="220" r="90"/>
         <circle class="k k-t" data-k="t" pathLength="1" fill="none" stroke="#4FA8D8" stroke-width="4" cx="338" cy="220" r="90"/>
         <text x="190" y="224" class="kl kl-kreis kl-m" fill="#0A2C5C" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">MENSCHEN</text>
         <text x="370" y="224" class="kl kl-kreis kl-t" fill="#2F8CC0" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">TECHNOLOGIE</text>
         <text x="280" y="228" class="kl kl-ki" fill="#0A2C5C" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700">KI</text>
+        <!-- Ebenen: weisse Füllung der Themen-Punkte, darüber der umlaufende Punkt, darüber die Ringe.
+             So läuft der Punkt hinter dem Ring durch und füllt dabei das Weiss im Ring aus. -->
+        <g class="knoten-fill" aria-hidden="true"><circle cx="163" cy="103" r="7" fill="#fff"/><circle cx="397" cy="103" r="7" fill="#fff"/><circle cx="397" cy="337" r="7" fill="#fff"/><circle cx="163" cy="337" r="7" fill="#fff"/></g>
+        <g class="trabant" aria-hidden="true"><circle cx="280" cy="55" r="6" fill="#0C6FA8"/></g>
         <g class="kl knoten" data-k="o">
-          <circle cx="163" cy="103" r="7" fill="#fff" stroke="#0A2C5C" stroke-width="3"/>
+          <circle cx="163" cy="103" r="7" fill="none" stroke="#0A2C5C" stroke-width="3"/>
           <text class="kl-l kl-m" fill="#0A2C5C" text-anchor="end" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="145" y="83">MENSCHEN</tspan><tspan x="145" y="101">BEFÄHIGEN</tspan></text>
         </g>
         <g class="kl knoten" data-k="o">
-          <circle cx="397" cy="103" r="7" fill="#fff" stroke="#4FA8D8" stroke-width="3"/>
+          <circle cx="397" cy="103" r="7" fill="none" stroke="#4FA8D8" stroke-width="3"/>
           <text class="kl-r kl-t" fill="#2F8CC0" text-anchor="start" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="415" y="83">PLAN &amp;</tspan><tspan x="415" y="101">GOVERNANCE</tspan></text>
         </g>
         <g class="kl knoten" data-k="o">
-          <circle cx="397" cy="337" r="7" fill="#fff" stroke="#4FA8D8" stroke-width="3"/>
+          <circle cx="397" cy="337" r="7" fill="none" stroke="#4FA8D8" stroke-width="3"/>
           <text class="kl-r kl-t" fill="#2F8CC0" text-anchor="start" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="415" y="351">USE CASES</tspan><tspan x="415" y="369">FINDEN</tspan></text>
         </g>
         <g class="kl knoten" data-k="o">
-          <circle cx="163" cy="337" r="7" fill="#fff" stroke="#0A2C5C" stroke-width="3"/>
+          <circle cx="163" cy="337" r="7" fill="none" stroke="#0A2C5C" stroke-width="3"/>
           <text class="kl-l kl-m" fill="#0A2C5C" text-anchor="end" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="145" y="351">KI SICHER</tspan><tspan x="145" y="369">NUTZEN</tspan></text>
         </g>
       </svg>
@@ -451,6 +454,6 @@
     </div>
     <div class="wrap copyright">© 2026 FABulous GmbH. Alle Rechte vorbehalten.</div>
   </footer>
-  <script type="module" src="/assets/js/main.js?v=e9d5e38"></script>
+  <script type="module" src="/assets/js/main.js?v=74f09b4"></script>
 </body>
 </html>

@@ -113,7 +113,7 @@ h2 em, .claim em { font-style: normal; color: var(--accent); display: block; }
 .kreise .kl-l { text-anchor: end; }
 .kreise .kl-r { text-anchor: start; }
 .kreise .kl-ki { font-size: 22px; letter-spacing: .02em; }
-.kreise .trabant { transform-box: view-box; transform-origin: 280px 220px; }
+.kreise .trabant { transform-box: view-box; transform-origin: 280px 220px; pointer-events: none; }
 .orbit .kl-kreis { font-size: 12px; letter-spacing: .1em; }
 .orbit svg { max-width: 500px; }
 
@@ -165,7 +165,7 @@ h2 em, .claim em { font-style: normal; color: var(--accent); display: block; }
 .section-dark strong { color: #fff; }
 .about { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
 .portrait { margin: 0; position: relative; }
-.portrait img { border-radius: var(--radius); aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; }
+.portrait img { border-radius: var(--radius); aspect-ratio: 4 / 5; object-fit: cover; object-position: 0% 15%; } /* links bündig: Hand mit Stift ganz sichtbar */
 .portrait { z-index: 0; isolation: isolate; }
 .portrait figcaption { margin-top: 1rem; font-size: .95rem; }
 .prose { font-size: 1.1rem; }
@@ -368,7 +368,7 @@ h3 { letter-spacing: -0.01em; }
 .kreise .k, .kreise .kl, .kreise .impuls, .kreise .mitte { transform-box: fill-box; transform-origin: center; }
 .kreise .k { pointer-events: all; }
 .anim .kreise .k { stroke-dasharray: 1; stroke-dashoffset: 1; }
-.anim .kreise .kl, .anim .kreise .mitte, .anim .kreise .trabant { opacity: 0; }
+.anim .kreise .kl, .anim .kreise .mitte, .anim .kreise .trabant, .anim .kreise .knoten-fill circle { opacity: 0; }
 .anim [data-reveal], .anim [data-reveal-group] > * { opacity: 0; }
 .anim .phases-line { transform: scaleX(0); }
 .anim .section-head:not(.is-in) .eyebrow::before,
