@@ -342,7 +342,7 @@ h3 { letter-spacing: -0.01em; }
 
 /* Haltung: Leitsatz-Band und Werte */
 .claim { background: var(--navy); color: #fff; border-radius: var(--radius); padding: clamp(2rem, 5vw, 3.5rem) clamp(1.5rem, 5vw, 4rem); font-size: clamp(1.6rem, 3.4vw, 2.6rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 clamp(3rem, 6vw, 4.5rem); position: relative; overflow: hidden; }
-.claim::after { content: ""; position: absolute; right: clamp(1rem, 4vw, 3rem); bottom: 50%; transform: translateY(50%); width: clamp(90px, 14vw, 170px); aspect-ratio: 120 / 76; background: url("../logos/bildmarke-dunkel.svg") no-repeat center / contain; }
+.claim::after { content: ""; position: absolute; right: clamp(1rem, 4vw, 3rem); bottom: 50%; transform: translateY(50%); width: clamp(90px, 14vw, 170px); aspect-ratio: 106 / 72; background: url("../logos/icon-dunkel.svg") no-repeat center / contain; }
 .values { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 2.5rem; }
 .values li { padding-left: 2.2rem; position: relative; }
 .values li::before { content: ""; position: absolute; left: 0; top: .35em; width: 24px; height: 16px; background: var(--icon-light) no-repeat center / contain; }
