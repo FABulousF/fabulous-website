@@ -114,6 +114,8 @@ h2 em, .claim em { font-style: normal; color: var(--accent); display: block; }
 .kreise .kl-r { text-anchor: start; }
 .kreise .kl-ki { font-size: 22px; letter-spacing: .02em; }
 .kreise .trabant { transform-box: view-box; transform-origin: 280px 220px; pointer-events: none; }
+.kreise .trabant.laeuft { animation: trabant-umlauf 24s linear infinite; }
+@keyframes trabant-umlauf { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 .orbit .kl-kreis { font-size: 12px; letter-spacing: .1em; }
 .orbit svg { max-width: 500px; }
 
