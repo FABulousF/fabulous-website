@@ -93,15 +93,24 @@ p { margin: 0 0 1em; }
 .hero { padding: clamp(3rem, 8vw, 6.5rem) 0 clamp(3rem, 7vw, 5.5rem); overflow: hidden; }
 .hero-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3rem; align-items: center; }
 .hero h1 em { font-style: normal; color: var(--accent); display: block; }
-.venn svg { width: 100%; max-width: 470px; margin-inline: auto; display: block; overflow: visible; }
-.venn .c { fill: none; stroke-width: 5; }
-.venn .cl { stroke: var(--navy); }
-.venn .cr { stroke: var(--blue); }
-.venn .lens { fill: var(--pastel); }
-.venn text { font-family: var(--font); text-anchor: middle; }
-.venn .vl { font-size: 13px; font-weight: 600; letter-spacing: .2em; fill: var(--muted); }
-.venn .va { font-size: 64px; font-weight: 700; fill: var(--navy); }
-.venn .vs { font-size: 12px; font-weight: 600; letter-spacing: .2em; fill: var(--accent); }
+.hero-visual { margin: 0; }
+/* Variante «kreise»: Mensch, Business, Technologie */
+.kreise svg { width: 100%; max-width: 440px; margin-inline: auto; display: block; overflow: visible; }
+.kreise .k { fill: none; stroke-width: 4; }
+.kreise .k1 { stroke: var(--navy); }
+.kreise .k2 { stroke: var(--accent); }
+.kreise .k3 { stroke: var(--blue); }
+.kreise text { font-family: var(--font); text-anchor: middle; }
+.kreise .kl { font-size: 13px; font-weight: 600; letter-spacing: .2em; fill: var(--muted); }
+.kreise .kcore { fill: #fff; stroke: var(--navy); stroke-width: 2; }
+.kreise .kc { font-size: 21px; font-weight: 700; fill: var(--navy); letter-spacing: .06em; }
+/* Variante «fab»: Bildmarke mit Auflösung */
+.fab { display: flex; flex-direction: column; align-items: center; gap: 2rem; }
+.fab img { width: 100%; max-width: 380px; }
+.fab-legend { list-style: none; margin: 0; padding: 0; display: flex; gap: 2.2rem; }
+.fab-legend li { display: flex; flex-direction: column; align-items: center; font-size: .8rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+.fab-legend b { font-size: 1.6rem; letter-spacing: 0; color: var(--navy); line-height: 1.2; }
+.fab-legend li:nth-child(2) b { color: var(--accent); }
 
 /* Sections */
 .section { padding: clamp(4rem, 9vw, 7rem) 0; }
@@ -186,7 +195,8 @@ p { margin: 0 0 1em; }
 /* Responsive */
 @media (max-width: 900px) {
   .hero-grid, .about, .contact-inner { grid-template-columns: 1fr; }
-  .venn svg { max-width: 320px; }
+  .kreise svg { max-width: 320px; }
+  .fab img { max-width: 280px; }
   .stats, .offer, .audience { grid-template-columns: 1fr; }
   .figure-label { min-height: 0; }
   .site-header nav { display: none; }
