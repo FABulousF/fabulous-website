@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /vorschau/
-Disallow: /fabulous-website/vorschau/
-Sitemap: https://fabulous-consulting.ch/sitemap.xml
