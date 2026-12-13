@@ -14,7 +14,15 @@
   <meta property="og:locale" content="de_CH">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=8b64143">
+  <script>
+    /* Animationen vorbereiten (vor dem ersten Rendern, verhindert Flackern). Lädt main.js nicht innert 3 s, wird alles statisch angezeigt. */
+    (function (d) {
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("animate" in Element.prototype)) return;
+      d.classList.add("anim");
+      setTimeout(function () { if (!d.classList.contains("anim-ready")) d.classList.remove("anim"); }, 3000);
+    })(document.documentElement);
+  </script>
+  <link rel="stylesheet" href="/assets/css/style.css?v=ce28822">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"FABulous GmbH","url":"https://fabulous-consulting.ch","email":"flurina@fabulous-consulting.ch","telephone":"+41 77 459 26 56",
    "address":{"@type":"PostalAddress","streetAddress":"Lorrainestrasse 63","postalCode":"3014","addressLocality":"Bern","addressCountry":"CH"},
@@ -72,5 +80,6 @@ Schweiz</p>
     </div>
     <div class="wrap copyright">© 2026 FABulous GmbH. Alle Rechte vorbehalten.</div>
   </footer>
+  <script type="module" src="/assets/js/main.js?v=ce28822"></script>
 </body>
 </html>

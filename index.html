@@ -14,7 +14,15 @@
   <meta property="og:locale" content="de_CH">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=8b64143">
+  <script>
+    /* Animationen vorbereiten (vor dem ersten Rendern, verhindert Flackern). Lädt main.js nicht innert 3 s, wird alles statisch angezeigt. */
+    (function (d) {
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("animate" in Element.prototype)) return;
+      d.classList.add("anim");
+      setTimeout(function () { if (!d.classList.contains("anim-ready")) d.classList.remove("anim"); }, 3000);
+    })(document.documentElement);
+  </script>
+  <link rel="stylesheet" href="/assets/css/style.css?v=ce28822">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"FABulous GmbH","url":"https://fabulous-consulting.ch","email":"flurina@fabulous-consulting.ch","telephone":"+41 77 459 26 56",
    "address":{"@type":"PostalAddress","streetAddress":"Lorrainestrasse 63","postalCode":"3014","addressLocality":"Bern","addressCountry":"CH"},
@@ -51,19 +59,20 @@
         <a class="btn" href="#kontakt">Erstgespräch vereinbaren</a><a class="btn btn-ghost" href="#angebot">Angebot ansehen</a>
       </div>
     </div>
-    <figure class="hero-visual kreise" aria-label="Drei sich überschneidende Kreise: Mensch, Business und Technologie">
+    <figure class="hero-visual kreise" data-animation="dezent" aria-label="Drei sich überschneidende Kreise: Mensch, Business und Technologie">
       <svg viewBox="0 0 420 380" role="img">
         <defs>
           <clipPath id="clip-m"><circle cx="210" cy="135" r="105"/></clipPath>
           <clipPath id="clip-t"><circle cx="275" cy="248" r="105"/></clipPath>
         </defs>
+        <circle class="impuls" cx="210" cy="211" r="22" fill="none" stroke="#4FA8D8" stroke-width="1.5" opacity="0"/>
         <g clip-path="url(#clip-m)"><circle class="mitte" fill="#E6F1FB" cx="145" cy="248" r="105" clip-path="url(#clip-t)"/></g>
-        <circle class="k k-m" fill="none" stroke="#0A2C5C" stroke-width="4" cx="210" cy="135" r="105"/>
-        <circle class="k k-b" fill="none" stroke="#0C6FA8" stroke-width="4" cx="145" cy="248" r="105"/>
-        <circle class="k k-t" fill="none" stroke="#4FA8D8" stroke-width="4" cx="275" cy="248" r="105"/>
-        <text x="210" y="92" class="kl kl-m" fill="#0A2C5C" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2">MENSCH</text>
-        <text x="111" y="290" class="kl kl-b" fill="#0C6FA8" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2">BUSINESS</text>
-        <text x="309" y="290" class="kl kl-t" fill="#2F8CC0" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2">TECHNOLOGIE</text>
+        <circle class="k k-m" data-k="m" pathLength="1" fill="none" stroke="#0A2C5C" stroke-width="4" cx="210" cy="135" r="105"/>
+        <circle class="k k-b" data-k="b" pathLength="1" fill="none" stroke="#0C6FA8" stroke-width="4" cx="145" cy="248" r="105"/>
+        <circle class="k k-t" data-k="t" pathLength="1" fill="none" stroke="#4FA8D8" stroke-width="4" cx="275" cy="248" r="105"/>
+        <text x="210" y="92" class="kl kl-m" data-k="m" fill="#0A2C5C" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2">MENSCH</text>
+        <text x="111" y="290" class="kl kl-b" data-k="b" fill="#0C6FA8" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2">BUSINESS</text>
+        <text x="309" y="290" class="kl kl-t" data-k="t" fill="#2F8CC0" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2">TECHNOLOGIE</text>
       </svg>
     </figure>
   </div>
@@ -72,30 +81,30 @@
 
 <section class="section" id="herausforderung">
   <div class="wrap">
-    <header class="section-head">
+    <header class="section-head" data-reveal>
   <p class="eyebrow">Die Ausgangslage</p>
   <h2>Digitalisierung passiert. Aber sie wirkt oft nicht.</h2>
   <p class="lead">Was viele Organisationen erleben, lässt sich auf drei Muster zurückführen.</p>
 </header>
 
-    <ol class="stats">
+    <ol class="stats" data-reveal-group>
       
       <li>
-        <p class="figure">~70%</p>
+        <p class="figure" data-count>~70%</p>
         <p class="figure-label">der Transformationen erreichen ihre Ziele nicht <span class="src">· McKinsey</span></p>
         <h3>Digitalisiert, aber nicht durchgängig</h3>
         <p>Einzelne Schritte werden digital, der Prozess als Ganzes bleibt Stückwerk.</p>
       </li>
       
       <li>
-        <p class="figure">5×</p>
+        <p class="figure" data-count>5×</p>
         <p class="figure-label">höhere Erfolgschance mit Fokus auf Menschen und Kultur <span class="src">· BCG</span></p>
         <h3>Eingeführt, aber nicht genutzt</h3>
         <p>Die neue Software ist live, doch der Alltag läuft weiter wie bisher.</p>
       </li>
       
       <li>
-        <p class="figure">2,3 Bio. USD</p>
+        <p class="figure" data-count>2,3 Bio. USD</p>
         <p class="figure-label">investiert in Digitalisierung ohne die erwartete Wirkung <span class="src">· IDC / McKinsey</span></p>
         <h3>Investiert, aber ohne Wirkung</h3>
         <p>Budget fliesst, aber niemand misst, ob der Mehrwert tatsächlich entsteht.</p>
@@ -108,16 +117,19 @@
 
 <section class="section section-tint" id="angebot">
   <div class="wrap">
-    <header class="section-head">
+    <header class="section-head" data-reveal>
   <p class="eyebrow">Angebot</p>
   <h2>Drei Hebel für Digitalisierung mit Wirkung</h2>
   <p class="lead">Durchgängig von der Analyse bis zum Monitoring, oder gezielt in einzelnen Phasen. Je nachdem, wo du gerade stehst.</p>
 </header>
 
-    <ol class="phases" aria-label="Phasen">
-      <li>Analyse</li><li>Konzept</li><li>Umsetzung</li><li>Verankerung</li><li>Monitoring</li>
-    </ol>
-    <div class="offer">
+    <div class="phases-wrap">
+      <ol class="phases" aria-label="Phasen" data-reveal-group>
+        <li>Analyse</li><li>Konzept</li><li>Umsetzung</li><li>Verankerung</li><li>Monitoring</li>
+      </ol>
+      <div class="phases-line" aria-hidden="true"></div>
+    </div>
+    <div class="offer" data-reveal-group>
       
       <article class="card">
         <p class="kicker">1 · Prozesse</p>
@@ -147,13 +159,13 @@
 
 <section class="section" id="kunden">
   <div class="wrap">
-    <header class="section-head">
+    <header class="section-head" data-reveal>
   <p class="eyebrow">Für wen</p>
   <h2>Für Organisationen mit hohem Anspruch an Sicherheit und Wirkung</h2>
   <p class="lead">FABulous begleitet mittelgrosse und grosse Organisationen in der Schweiz.</p>
 </header>
 
-    <div class="audience">
+    <div class="audience" data-reveal-group>
       
       <article>
         <svg class="icon" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 24 7l18 11M8 18h32M10 22v14M18 22v14M30 22v14M38 22v14M6 40h36"/></svg>
@@ -183,11 +195,11 @@
 
 <section class="section section-dark" id="ueber">
   <div class="wrap about">
-    <figure class="portrait">
+    <figure class="portrait" data-reveal="portrait">
       <img src="/assets/img/flurina-baumann.jpg" alt="Portrait von Flurina Baumann" width="1000" height="1122">
       <figcaption><strong>Flurina Baumann</strong><br>Gründerin und Geschäftsführerin</figcaption>
     </figure>
-    <div>
+    <div data-reveal>
       <p class="eyebrow">Über FABulous</p>
       <h2>It’s about people, not technology.</h2>
       <div class="prose"><p>FABulous ist eine unabhängige Schweizer Beratung für Digitalisierung in Zeiten von KI. <strong>FAB steht für Flurina Applied Business</strong>, und «Applied» ist Programm: FABulous berät nicht auf Folien, sondern setzt in der Praxis um, bis die Veränderung im Alltag ankommt.</p>
@@ -201,7 +213,7 @@
 
 
 <section class="section contact" id="kontakt">
-  <div class="wrap contact-inner">
+  <div class="wrap contact-inner" data-reveal-group>
     <div>
       <p class="eyebrow">Let’s talk</p>
       <h2>Wo stehst du mit deiner Digitalisierung?</h2>
@@ -239,5 +251,6 @@
     </div>
     <div class="wrap copyright">© 2026 FABulous GmbH. Alle Rechte vorbehalten.</div>
   </footer>
+  <script type="module" src="/assets/js/main.js?v=ce28822"></script>
 </body>
 </html>
