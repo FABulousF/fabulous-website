@@ -37,7 +37,7 @@
       setTimeout(function () { if (!d.classList.contains("anim-ready")) d.classList.remove("anim"); }, 3000);
     })(document.documentElement);
   </script>
-  <link rel="stylesheet" href="/vorschau/pr-10/assets/css/style.css?v=4c00349">
+  <link rel="stylesheet" href="/vorschau/pr-10/assets/css/style.css?v=576b27f">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"FABulous GmbH","url":"https://fabulous-consulting.ch","email":"flurina@fabulous-consulting.ch","telephone":"+41 77 459 26 56",
    "address":{"@type":"PostalAddress","streetAddress":"Lorrainestrasse 63","postalCode":"3014","addressLocality":"Bern","addressCountry":"CH"},
@@ -91,24 +91,26 @@
         <text x="190" y="224" class="kl kl-kreis kl-m" fill="#0A2C5C" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">MENSCHEN</text>
         <text x="370" y="224" class="kl kl-kreis kl-t" fill="#2F8CC0" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">TECHNOLOGIE</text>
         <text x="280" y="228" class="kl kl-ki" fill="#0A2C5C" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700">KI</text>
+        <!-- Ebenen: weisse Füllung der Themen-Punkte, darüber der umlaufende Punkt, darüber die Ringe.
+             So läuft der Punkt hinter dem Ring durch und füllt dabei das Weiss im Ring aus. -->
+        <g class="knoten-fill" aria-hidden="true"><circle cx="163" cy="103" r="7" fill="#fff"></circle><circle cx="397" cy="103" r="7" fill="#fff"></circle><circle cx="397" cy="337" r="7" fill="#fff"></circle><circle cx="163" cy="337" r="7" fill="#fff"></circle></g>
+        <g class="trabant" aria-hidden="true"><circle cx="280" cy="55" r="6" fill="#0C6FA8"></circle></g>
         <g class="kl knoten" data-k="o">
-          <circle cx="163" cy="103" r="7" fill="#fff" stroke="#0A2C5C" stroke-width="3"></circle>
+          <circle cx="163" cy="103" r="7" fill="none" stroke="#0A2C5C" stroke-width="3"></circle>
           <text class="kl-l kl-m" fill="#0A2C5C" text-anchor="end" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="145" y="83">MENSCHEN</tspan><tspan x="145" y="101">BEFÄHIGEN</tspan></text>
         </g>
         <g class="kl knoten" data-k="o">
-          <circle cx="397" cy="103" r="7" fill="#fff" stroke="#4FA8D8" stroke-width="3"></circle>
+          <circle cx="397" cy="103" r="7" fill="none" stroke="#4FA8D8" stroke-width="3"></circle>
           <text class="kl-r kl-t" fill="#2F8CC0" text-anchor="start" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="415" y="83">PLAN &amp;</tspan><tspan x="415" y="101">GOVERNANCE</tspan></text>
         </g>
         <g class="kl knoten" data-k="o">
-          <circle cx="397" cy="337" r="7" fill="#fff" stroke="#4FA8D8" stroke-width="3"></circle>
+          <circle cx="397" cy="337" r="7" fill="none" stroke="#4FA8D8" stroke-width="3"></circle>
           <text class="kl-r kl-t" fill="#2F8CC0" text-anchor="start" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="415" y="351">USE CASES</tspan><tspan x="415" y="369">FINDEN</tspan></text>
         </g>
         <g class="kl knoten" data-k="o">
-          <circle cx="163" cy="337" r="7" fill="#fff" stroke="#0A2C5C" stroke-width="3"></circle>
+          <circle cx="163" cy="337" r="7" fill="none" stroke="#0A2C5C" stroke-width="3"></circle>
           <text class="kl-l kl-m" fill="#0A2C5C" text-anchor="end" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="145" y="351">KI SICHER</tspan><tspan x="145" y="369">NUTZEN</tspan></text>
         </g>
-        <!-- Trabant zuletzt, damit er über den Themen-Punkten liegt und ihr Weiss ausfüllt -->
-        <g class="trabant" aria-hidden="true"><circle cx="280" cy="55" r="6" fill="#0C6FA8"></circle></g>
       </svg>
     </figure>
   </div>
@@ -454,6 +456,6 @@
     </div>
     <div class="wrap copyright">© 2026 FABulous GmbH. Alle Rechte vorbehalten.</div>
   </footer>
-  <script type="module" src="/vorschau/pr-10/assets/js/main.js?v=4c00349"></script>
+  <script type="module" src="/vorschau/pr-10/assets/js/main.js?v=576b27f"></script>
 </body>
 </html>

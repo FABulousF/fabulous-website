@@ -368,7 +368,7 @@ h3 { letter-spacing: -0.01em; }
 .kreise .k, .kreise .kl, .kreise .impuls, .kreise .mitte { transform-box: fill-box; transform-origin: center; }
 .kreise .k { pointer-events: all; }
 .anim .kreise .k { stroke-dasharray: 1; stroke-dashoffset: 1; }
-.anim .kreise .kl, .anim .kreise .mitte, .anim .kreise .trabant { opacity: 0; }
+.anim .kreise .kl, .anim .kreise .mitte, .anim .kreise .trabant, .anim .kreise .knoten-fill circle { opacity: 0; }
 .anim [data-reveal], .anim [data-reveal-group] > * { opacity: 0; }
 .anim .phases-line { transform: scaleX(0); }
 .anim .section-head:not(.is-in) .eyebrow::before,
