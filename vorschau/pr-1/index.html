@@ -53,13 +53,20 @@
         <a class="btn" href="#kontakt">Erstgespräch vereinbaren</a><a class="btn btn-ghost" href="#angebot">Angebot ansehen</a>
       </div>
     </div>
-    <figure class="hero-visual fab" aria-label="Bildmarke FAB: Flurina Applied Business">
-      <img src="/fabulous-website/vorschau/pr-1/assets/logos/bildmarke-hell.svg" alt="FAB" width="360" height="228">
-      <ol class="fab-legend">
-        <li><b>F</b>Flurina</li>
-        <li><b>A</b>Applied</li>
-        <li><b>B</b>Business</li>
-      </ol>
+    <figure class="hero-visual kreise" aria-label="Drei sich überschneidende Kreise: Mensch, Business und Technologie">
+      <svg viewBox="0 0 420 380" role="img">
+        <defs>
+          <clipPath id="clip-m"><circle cx="210" cy="135" r="105"></circle></clipPath>
+          <clipPath id="clip-t"><circle cx="275" cy="248" r="105"></circle></clipPath>
+        </defs>
+        <g clip-path="url(#clip-m)"><circle class="mitte" cx="145" cy="248" r="105" clip-path="url(#clip-t)"></circle></g>
+        <circle class="k k-m" cx="210" cy="135" r="105"></circle>
+        <circle class="k k-b" cx="145" cy="248" r="105"></circle>
+        <circle class="k k-t" cx="275" cy="248" r="105"></circle>
+        <text x="210" y="92" class="kl kl-m">MENSCH</text>
+        <text x="111" y="290" class="kl kl-b">BUSINESS</text>
+        <text x="309" y="290" class="kl kl-t">TECHNOLOGIE</text>
+      </svg>
     </figure>
   </div>
 </section>
