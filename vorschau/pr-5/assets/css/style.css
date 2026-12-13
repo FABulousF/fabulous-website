@@ -292,14 +292,14 @@ h3 { letter-spacing: -0.01em; }
 .offer-4 { grid-template-columns: repeat(2, 1fr); }
 
 /* Vorgehen: Roadmap mit Phasen und Quality Gates */
-.roadmap-bands { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5rem; margin-bottom: 1.2rem; }
+.roadmap-bands { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5rem; margin-top: 1.8rem; }
 .roadmap-bands p { margin: 0; padding: .55rem 1rem; border-radius: 999px; background: var(--pastel); color: var(--navy); font-size: .85rem; font-weight: 600; text-align: center; }
-.roadmap-bands p + p { background: var(--navy); color: #fff; }
 .roadmap-track { position: relative; }
 .roadmap-line { position: absolute; left: 0; right: 0; top: calc(1.25rem - 1px); margin: 0; }
 .roadmap { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5rem; position: relative; }
 .roadmap li { display: flex; flex-direction: column; }
-.roadmap-nr { width: 2.5rem; height: 2.5rem; border-radius: 50%; display: grid; place-items: center; background: var(--navy); color: #fff; font-weight: 700; box-shadow: 0 0 0 6px var(--bg, #fff); margin-bottom: 1.2rem; }
+.roadmap-nr { width: 2.5rem; height: 2.5rem; border-radius: 50%; display: grid; place-items: center; background: var(--navy); color: #fff; font-weight: 700; box-shadow: 0 0 0 6px var(--ring, #fff); margin-bottom: 1.2rem; }
+.section-tint .roadmap-nr { --ring: var(--offwhite); }
 .roadmap li:nth-child(n+4) .roadmap-nr { background: var(--accent); }
 .roadmap-horizon { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin: 0 0 .4rem; }
 .roadmap h3 { font-size: 1.1rem; margin: 0 0 .5rem; }
@@ -308,19 +308,43 @@ h3 { letter-spacing: -0.01em; }
 .gate span { color: var(--accent); }
 
 /* Referenzen */
-.cases { display: grid; grid-template-columns: minmax(0, 52rem); gap: 1.5rem; }
+.cases { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
 .case-meta { color: var(--muted); font-size: .9rem; margin: .2rem 0 1rem; }
 .case-steps { margin: 1rem 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; border-top: 1px solid var(--line); padding-top: 1.2rem; }
 .case-steps dt { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--navy); margin-bottom: .4rem; }
 .case-steps dd { margin: 0; color: var(--muted); font-size: .95rem; }
-.industries { margin-top: 2.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.5rem; }
-.industries .kicker { margin: 0; }
-.industries ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
-.industries li { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: .4rem 1rem; font-size: .9rem; font-weight: 500; color: var(--navy); }
+.chips { margin-top: 2.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.5rem; }
+.chips .kicker { margin: 0; }
+.chips ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.chips li { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: .4rem 1rem; font-size: .9rem; font-weight: 500; color: var(--navy); }
+.section:not(.section-tint) .chips li { background: var(--offwhite); }
+.case-tags { list-style: none; padding: 0; margin: .2rem 0 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.case-tags li { background: var(--pastel); color: var(--accent); border-radius: 999px; padding: .2rem .75rem; font-size: .8rem; font-weight: 600; }
+
+/* Vorgehen: Rollen */
+.roles { margin-top: clamp(2.5rem, 5vw, 3.5rem); padding-top: 2rem; border-top: 1px solid var(--line); }
+.roles h3 { margin: 0 0 1.2rem; }
+.roles dl { margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.roles dl > div { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem 1.5rem; }
+.roles dt { font-weight: 700; color: var(--navy); margin-bottom: .35rem; }
+.roles dd { margin: 0; color: var(--muted); font-size: .95rem; }
+
+/* Haltung: Leitsatz-Band und Werte */
+.claim { background: var(--navy); color: #fff; border-radius: var(--radius); padding: clamp(2rem, 5vw, 3.5rem) clamp(1.5rem, 5vw, 4rem); font-size: clamp(1.6rem, 3.4vw, 2.6rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 clamp(3rem, 6vw, 4.5rem); position: relative; overflow: hidden; }
+.claim::after { content: ""; position: absolute; right: clamp(1rem, 4vw, 3rem); bottom: 50%; transform: translateY(50%); width: clamp(90px, 14vw, 170px); aspect-ratio: 40 / 26; background: var(--icon-dark) no-repeat center / contain; opacity: .35; }
+.values { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 2.5rem; }
+.values li { padding-left: 2.2rem; position: relative; }
+.values li::before { content: ""; position: absolute; left: 0; top: .35em; width: 24px; height: 16px; background: var(--icon-light) no-repeat center / contain; }
+.values h3 { font-size: 1.1rem; margin: 0 0 .4rem; }
+.values p { color: var(--muted); margin: 0; }
 
 @media (max-width: 900px) {
   .offer-4, .case-steps { grid-template-columns: 1fr; }
-  .roadmap-bands, .roadmap-line { display: none; }
+  .roadmap-line { display: none; }
+  .roadmap-bands { grid-template-columns: 1fr; }
+  .roadmap-bands p { grid-column: auto !important; }
+  .roles dl, .values { grid-template-columns: 1fr; }
+  .claim::after { display: none; }
   .roadmap { grid-template-columns: 1fr; gap: 2rem; }
   .roadmap li { padding-left: 3.5rem; position: relative; }
   .roadmap-nr { position: absolute; left: 0; top: 0; margin: 0; }
