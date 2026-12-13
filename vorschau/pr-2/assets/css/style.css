@@ -155,8 +155,8 @@ p { margin: 0 0 1em; }
 .portrait { margin: 0; position: relative; }
 .portrait img { border-radius: var(--radius); aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; }
 .portrait::before {
-  content: ""; position: absolute; inset: -34px -40px auto auto; width: 150px; height: 98px;
-  background: var(--icon-dark) no-repeat center / contain; z-index: -1; opacity: .9;
+  content: ""; position: absolute; inset: -96px -28px auto auto; width: 120px; height: 78px;
+  background: var(--icon-dark) no-repeat center / contain; opacity: .9;
 }
 .portrait { z-index: 0; isolation: isolate; }
 .portrait figcaption { margin-top: 1rem; font-size: .95rem; }
