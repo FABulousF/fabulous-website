@@ -343,7 +343,7 @@ h3 { letter-spacing: -0.01em; }
 .roles dd { margin: 0; color: var(--muted); font-size: .95rem; }
 
 /* Haltung: Leitsatz-Band und Werte */
-/* Claim als durchgehendes Band zwischen Referenzen (weiss) und Haltung (grau), randabfallend */
+/* Claim als durchgehendes Band zwischen Referenzen (weiss) und Haltung (grau), randabfallend (Rand zu Rand) */
 .claim-band { background: var(--navy); color: #fff; overflow: hidden; }
 .claim { padding: clamp(2.5rem, 6vw, 4rem) 0; padding-right: clamp(0px, 18vw, 220px); font-size: clamp(1.6rem, 3.4vw, 2.6rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; margin: 0; position: relative; }
 .claim::after { content: ""; position: absolute; right: 0; bottom: 50%; transform: translateY(50%); width: clamp(90px, 14vw, 170px); aspect-ratio: 106 / 72; background: url("../logos/icon-dunkel.svg") no-repeat center / contain; }
