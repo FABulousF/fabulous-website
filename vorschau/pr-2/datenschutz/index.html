@@ -16,14 +16,14 @@
   <link rel="icon" href="/fabulous-website/vorschau/pr-2/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/fabulous-website/vorschau/pr-2/assets/fonts/roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
   <script>
-    /* Hero-Animation vorbereiten (vor dem ersten Rendern, verhindert Flackern). Lädt hero.js nicht innert 3 s, bleibt die statische Grafik. */
+    /* Animationen vorbereiten (vor dem ersten Rendern, verhindert Flackern). Lädt main.js nicht innert 3 s, wird alles statisch angezeigt. */
     (function (d) {
       if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("animate" in Element.prototype)) return;
-      d.classList.add("hero-anim");
-      setTimeout(function () { if (!d.classList.contains("hero-ready")) d.classList.remove("hero-anim"); }, 3000);
+      d.classList.add("anim");
+      setTimeout(function () { if (!d.classList.contains("anim-ready")) d.classList.remove("anim"); }, 3000);
     })(document.documentElement);
   </script>
-  <link rel="stylesheet" href="/fabulous-website/vorschau/pr-2/assets/css/style.css?v=fbcbb8c">
+  <link rel="stylesheet" href="/fabulous-website/vorschau/pr-2/assets/css/style.css?v=d02fa46">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"FABulous GmbH","url":"https://fabulous-consulting.ch","email":"flurina@fabulous-consulting.ch","telephone":"+41 77 459 26 56",
    "address":{"@type":"PostalAddress","streetAddress":"Lorrainestrasse 63","postalCode":"3014","addressLocality":"Bern","addressCountry":"CH"},
@@ -94,5 +94,6 @@
     </div>
     <div class="wrap copyright">© 2026 FABulous GmbH. Alle Rechte vorbehalten.</div>
   </footer>
+  <script type="module" src="/fabulous-website/vorschau/pr-2/assets/js/main.js?v=d02fa46"></script>
 </body>
 </html>

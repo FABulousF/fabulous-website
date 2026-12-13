@@ -206,8 +206,106 @@ p { margin: 0 0 1em; }
 /* Hinweis auf PR-Vorschauseiten */
 .preview-bar { background: var(--accent); color: #fff; text-align: center; font-size: .85rem; font-weight: 600; letter-spacing: .04em; padding: .45rem 1rem; }
 
-/* Hero-Animation (src/scripts/hero.js). Ohne JS / mit reduzierter Bewegung greift nichts davon. */
+
+/* ==========================================================================
+   Modernisierung (Typo, Weissraum, Flächen) – nur Brandbook-Farben
+   ========================================================================== */
+h1 { font-size: clamp(2.6rem, 6vw, 4.75rem); line-height: 1.04; letter-spacing: -0.03em; }
+h2 { font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.08; letter-spacing: -0.025em; }
+h3 { letter-spacing: -0.01em; }
+.section { padding: clamp(5rem, 11vw, 8.5rem) 0; }
+.section-head { margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.lead { font-size: clamp(1.1rem, 1.4vw, 1.25rem); line-height: 1.65; }
+
+/* Header: Linie und Schatten beim Scrollen */
+.site-header { transition: box-shadow .3s, border-color .3s, background-color .3s; }
+.site-header.is-scrolled { background: color-mix(in srgb, var(--bg) 94%, transparent); border-bottom-color: var(--line); box-shadow: 0 10px 30px -22px rgb(10 44 92 / .45); }
+.brand img { transition: transform .3s; transform-origin: left center; }
+.site-header.is-scrolled .brand img { transform: scale(.9); }
+.site-header nav a { position: relative; }
+.site-header nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .3s cubic-bezier(.16,1,.3,1); }
+.site-header nav a:hover::after { transform: scaleX(1); }
+
+/* Hero: feines Raster und Pastell-Schimmer hinter der Grafik */
+.hero { position: relative; isolation: isolate; }
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 56px 56px; opacity: .6;
+  -webkit-mask-image: radial-gradient(ellipse 55% 70% at 78% 50%, #000 0%, transparent 70%);
+          mask-image: radial-gradient(ellipse 55% 70% at 78% 50%, #000 0%, transparent 70%);
+}
+.hero-visual { position: relative; }
+.hero-visual::before {
+  content: ""; position: absolute; inset: 8% 10%; z-index: -1; border-radius: 50%;
+  background: radial-gradient(circle, var(--pastel) 0%, rgb(230 241 251 / 0) 70%);
+}
+
+/* Buttons: Pfeil und Druck-Feedback */
+.btn { transition: background .25s, border-color .25s, color .25s, transform .2s, box-shadow .25s; }
+.btn:not(.btn-small)::after {
+  content: ""; width: 1em; height: 1em; flex: none; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+  transition: transform .3s cubic-bezier(.16,1,.3,1);
+}
+.btn:hover::after { transform: translateX(4px); }
+.btn:hover { box-shadow: 0 12px 24px -14px rgb(10 44 92 / .6); }
+.btn:active { transform: translateY(0) scale(.97); }
+.btn:focus-visible, a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+/* Eyebrow-Marker: Doppelkreis gleitet ein */
+.eyebrow::before { transition: transform .8s cubic-bezier(.16,1,.3,1), opacity .8s; }
+
+/* Statistik: grössere Zahlen, feine Linie mit Akzent */
+.figure { font-size: clamp(2.8rem, 4.4vw, 3.75rem); letter-spacing: -0.035em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.stats li { border-top: 1px solid var(--line); position: relative; }
+.stats li::before { content: ""; position: absolute; left: 0; top: -2px; width: 56px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, var(--navy), var(--accent)); }
+
+/* Phasen-Leiste mit Fortschrittslinie */
+.phases-wrap { margin: 0 0 clamp(2.5rem, 5vw, 3.5rem); }
+.phases-wrap .phases { margin: 0; }
+.phases-line { height: 2px; margin-top: 1rem; border-radius: 2px; transform-origin: left center; background: linear-gradient(90deg, var(--navy), var(--accent) 55%, var(--blue)); opacity: .9; }
+.phases li { transition: border-color .25s, background-color .25s; }
+.phases li:hover { border-color: var(--accent); background: var(--pastel); }
+
+/* Karten: sanfter Lift mit Akzentlinie */
+.card { position: relative; overflow: hidden; transition: transform .45s cubic-bezier(.16,1,.3,1), box-shadow .45s, border-color .3s; }
+.card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(90deg, var(--navy), var(--accent), var(--blue)); transform: scaleX(0); transform-origin: left; transition: transform .6s cubic-bezier(.16,1,.3,1); }
+.card:hover { transform: translateY(-6px); border-color: transparent; box-shadow: 0 28px 50px -28px rgb(10 44 92 / .45); }
+.card:hover::before { transform: scaleX(1); }
+
+/* Für wen: Icon-Kachel */
+.audience .icon { width: 56px; height: 56px; padding: 10px; border-radius: 14px; background: var(--pastel); transition: transform .4s cubic-bezier(.16,1,.3,1); }
+.audience article:hover .icon { transform: translateY(-3px); }
+
+/* Über FABulous: dezenter Lichtschein */
+.section-dark { position: relative; overflow: hidden; isolation: isolate; }
+.section-dark::before { content: ""; position: absolute; z-index: -1; width: 720px; height: 720px; right: -220px; top: -260px; border-radius: 50%; background: radial-gradient(circle, rgb(12 111 168 / .35) 0%, rgb(12 111 168 / 0) 65%); pointer-events: none; }
+.portrait img { will-change: clip-path, transform; }
+
+/* Kontakt: Verlauf ins Pastell */
+.contact { background: linear-gradient(180deg, var(--bg) 0%, var(--pastel) 100%); }
+.contact-card { box-shadow: 0 30px 60px -40px rgb(10 44 92 / .35); }
+
+/* ==========================================================================
+   Animationen (src/scripts/main.js). Nur mit Klasse «anim» (Inline-Script im <head>,
+   nur ohne «Bewegung reduzieren»). Ohne JS bleibt alles sichtbar.
+   ========================================================================== */
 .kreise .k, .kreise .kl, .kreise .impuls, .kreise .mitte { transform-box: fill-box; transform-origin: center; }
 .kreise .k { pointer-events: all; }
-.hero-anim .kreise .k { stroke-dasharray: 1; stroke-dashoffset: 1; }
-.hero-anim .kreise .kl, .hero-anim .kreise .mitte { opacity: 0; }
+.anim .kreise .k { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.anim .kreise .kl, .anim .kreise .mitte { opacity: 0; }
+.anim [data-reveal], .anim [data-reveal-group] > * { opacity: 0; }
+.anim .phases-line { transform: scaleX(0); }
+.anim .section-head:not(.is-in) .eyebrow::before,
+.anim [data-reveal]:not(.is-in) > .eyebrow::before { opacity: 0; transform: translateX(-12px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .card, .card::before, .btn, .btn::after, .brand img, .site-header nav a::after, .audience .icon { transition: none; }
+}
+
+@media (max-width: 520px) {
+  .contact-card dl { grid-template-columns: 1fr; gap: .15rem; }
+  .contact-card dd { margin-bottom: .8rem; }
+}
