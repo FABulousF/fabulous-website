@@ -93,6 +93,9 @@ p { margin: 0 0 1em; }
 .hero { padding: clamp(3rem, 8vw, 6.5rem) 0 clamp(3rem, 7vw, 5.5rem); overflow: hidden; }
 .hero-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3rem; align-items: center; }
 .hero h1 em { font-style: normal; color: var(--accent); display: block; }
+/* Zweiteilige Haupttitel: erster Teil Navy, zweiter Teil Mittelblau auf eigener Zeile */
+h2 em, .claim em { font-style: normal; color: var(--accent); display: block; }
+.claim em, .section-dark h2 em { color: var(--blue); }
 .hero-visual { margin: 0; }
 /* Hero: Mensch, Business, Technologie */
 .kreise svg { width: 100%; max-width: 440px; margin-inline: auto; display: block; overflow: visible; }
@@ -110,13 +113,15 @@ p { margin: 0 0 1em; }
 .kreise .kl-l { text-anchor: end; }
 .kreise .kl-r { text-anchor: start; }
 .kreise .kl-ki { font-size: 22px; letter-spacing: .02em; }
-.kreise .trabant { transform-box: view-box; transform-origin: 260px 210px; }
+.kreise .trabant { transform-box: view-box; transform-origin: 280px 220px; }
+.orbit .kl-kreis { font-size: 12px; letter-spacing: .1em; }
 .orbit svg { max-width: 500px; }
 
 /* Sections */
 .section { padding: clamp(4rem, 9vw, 7rem) 0; }
 .section-tint { background: var(--offwhite); }
-.section-head { max-width: 46rem; margin-bottom: 3rem; }
+.section-head { max-width: 58rem; margin-bottom: 3rem; }
+.section-head .lead { max-width: 46rem; }
 
 /* Stats */
 .stats { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
@@ -197,6 +202,7 @@ p { margin: 0 0 1em; }
   .kreise svg { max-width: 320px; }
   .orbit svg { max-width: 460px; }
   .orbit text { font-size: 17px; }
+  .orbit .kl-kreis { font-size: 14px; letter-spacing: .06em; }
   .kreise .kl-ki { font-size: 24px; }
   .stats, .offer, .audience { grid-template-columns: 1fr; }
   .figure-label { min-height: 0; }
