@@ -37,7 +37,7 @@
       setTimeout(function () { if (!d.classList.contains("anim-ready")) d.classList.remove("anim"); }, 3000);
     })(document.documentElement);
   </script>
-  <link rel="stylesheet" href="/vorschau/pr-18/assets/css/style.css?v=b279f03">
+  <link rel="stylesheet" href="/vorschau/pr-18/assets/css/style.css?v=b36785b">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"FABulous GmbH","url":"https://fabulous-consulting.ch","email":"flurina@fabulous-consulting.ch","telephone":"+41 77 459 26 56",
    "address":{"@type":"PostalAddress","streetAddress":"Lorrainestrasse 63","postalCode":"3014","addressLocality":"Bern","addressCountry":"CH"},
@@ -94,12 +94,12 @@
              Ebenen: weisse Füllung der Themen-Punkte, darüber der umlaufende Punkt, darüber die Ringe.
              So läuft der Punkt hinter dem Ring durch und füllt dabei das Weiss im Ring aus. -->
         <g class="knoten-fill" aria-hidden="true"><circle cx="158.36" cy="156.36" r="7" fill="#fff"></circle><circle cx="401.64" cy="156.36" r="7" fill="#fff"></circle><circle cx="401.64" cy="283.64" r="7" fill="#fff"></circle><circle cx="158.36" cy="283.64" r="7" fill="#fff"></circle></g>
-        <!-- Zwei umlaufende Punkte, einer pro Kreis: links Menschen (gegen den Uhrzeigersinn), rechts Technologie (im Uhrzeigersinn).
-             Beide starten oben in der Schnittmenge, laufen spiegelbildlich und treffen sich an beiden Schnittpunkten (KI).
+        <!-- Zwei umlaufende Punkte, einer pro Kreis, beide gegen den Uhrzeigersinn. Start oben in der Schnittmenge:
+             der Punkt auf «Menschen» startet nach oben (Aussenbogen), der Punkt auf «Technologie» nach unten (durch die Schnittmenge).
              Pfade relativ zum Startpunkt, damit die Punkte ohne Animation ruhig an ihrem Platz stehen. -->
         <g class="trabant" aria-hidden="true">
           <circle cx="280" cy="151.18" r="6" fill="#0C6FA8"><animateMotion begin="indefinite" dur="16s" repeatCount="indefinite" path="M0,0 A90,90 0 1 0 0,137.64 A90,90 0 0 0 0,0 Z"></animateMotion></circle>
-          <circle cx="280" cy="151.18" r="6" fill="#0C6FA8"><animateMotion begin="indefinite" dur="16s" repeatCount="indefinite" path="M0,0 A90,90 0 1 1 0,137.64 A90,90 0 0 1 0,0 Z"></animateMotion></circle>
+          <circle cx="280" cy="151.18" r="6" fill="#0C6FA8"><animateMotion begin="indefinite" dur="16s" repeatCount="indefinite" path="M0,0 A90,90 0 0 0 0,137.64 A90,90 0 1 0 0,0 Z"></animateMotion></circle>
         </g>
         <g class="kl knoten" data-k="m">
           <circle cx="158.36" cy="156.36" r="7" fill="none" stroke="#0A2C5C" stroke-width="3"></circle>
@@ -462,6 +462,6 @@
     </div>
     <div class="wrap copyright">© 2026 FABulous GmbH. Alle Rechte vorbehalten.</div>
   </footer>
-  <script type="module" src="/vorschau/pr-18/assets/js/main.js?v=b279f03"></script>
+  <script type="module" src="/vorschau/pr-18/assets/js/main.js?v=b36785b"></script>
 </body>
 </html>
