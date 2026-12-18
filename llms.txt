@@ -100,6 +100,49 @@ Hintergrund von Flurina Baumann (Gründerin und Geschäftsführerin):
 - Verwurzelt im Banken- und Finanzsektor: Bankausbildung und mehrjährige Kundenberatung
 - MSc Business Administration (Masterthesis zu Big Data und KI), CAS Digitale Strategie sowie Innovations- und Changemanagement
 
+## Häufige Fragen
+
+### Was ist KI-Transformation?
+
+KI-Transformation heisst, KI so im Unternehmen einzuführen, dass sie im Alltag sicher und mit Nutzen eingesetzt wird. Dazu gehören ein klarer Plan, eine Governance, befähigte Mitarbeitende und Use Cases, die auf Effizienz und Ertrag wirken. Entscheidend sind dabei die Menschen, nicht die Technologie.
+
+### Wo fange ich mit KI im Unternehmen an?
+
+Mit einer Standortbestimmung. FABulous erhebt, wie KI heute genutzt wird, wo Potenzial liegt und welche Haltung im Unternehmen herrscht. Daraus entsteht ein Plan mit klaren Etappen, den das Management versteht und mitträgt.
+
+### Was gehört in eine KI-Governance?
+
+Wenige klare Regeln statt vieler diffuser: Nutzungsregeln, eine Datenampel, die zeigt, welche Daten in welche Tools dürfen, ein Freigabeprozess für neue Tools und ein Toolvergleich. So wissen Mitarbeitende, was sie dürfen. Die Risiken sinken, ohne die Nutzung abzuwürgen.
+
+### Was tun gegen Schatten-KI?
+
+Verbote allein helfen selten. Wirksamer sind sichere, freigegebene Tools, klare Spielregeln und Trainings. Dann nutzen die Mitarbeitenden KI dort, wo es erlaubt ist, statt über private Gratis-Konten.
+
+### Wie bringe ich meine Mitarbeitenden dazu, KI zu nutzen?
+
+Mit Trainings für Einsteigerinnen und Einsteiger und für Fortgeschrittene, mit Hands-on-Workshops und mit KI-Champions aus allen Bereichen, die Wissen weitergeben. Kommunikation macht echte Anwendungsfälle und die Menschen dahinter sichtbar. Das motiviert zum Mitmachen.
+
+### Was ist der Unterschied zwischen Generative AI und Agentic AI?
+
+Generative AI erstellt auf Anfrage Inhalte wie Texte, Bilder oder Zusammenfassungen, zum Beispiel in einem KI-Chatbot. Agentic AI geht weiter: KI-Agents erledigen Aufgaben selbstständig und in mehreren Schritten. FABulous bezieht beides mit ein.
+
+### Wie lange dauert eine KI-Transformation?
+
+Das hängt stark vom Reifegrad des Unternehmens ab. KI-Transformation ist ein laufender Prozess. Unterstützung durch FABulous gibt es punktuell, etwa für eine Standortbestimmung oder eine Governance, oder als Begleitung über längere Zeit. FABulous hilft auch, intern ein KI-Programm aufzubauen und eine Person zu befähigen, die es künftig selbst weiterführt.
+
+### Was kostet die Begleitung durch FABulous?
+
+Nach einem unverbindlichen Erstgespräch erhältst du eine Offerte, die auf dein Vorhaben zugeschnitten ist. Abgerechnet wird meistens nach Aufwand.
+
+### Für welche Unternehmen eignet sich die Begleitung?
+
+Für Unternehmen jeder Grösse und Branche. Ob gross oder klein: Die meisten kämpfen derzeit mit ähnlichen Herausforderungen rund um KI. Startpunkt und Ausmass sind dabei immer verschieden, deshalb stellt FABulous die Begleitung individuell zusammen.
+
+### Ist FABulous an bestimmte KI-Anbieter gebunden?
+
+Nein. FABulous ist unabhängig und arbeitet grundsätzlich im Interesse ihrer Kundinnen und Kunden. Empfohlen wird, was zum Unternehmen passt.
+
+
 ## Kontakt
 
 Erzähl von deinem Vorhaben und deinen Fragen rund um KI. Ein erstes Gespräch ist unverbindlich und zeigt schnell, ob und wie FABulous helfen kann.
