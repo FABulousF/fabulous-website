@@ -113,9 +113,7 @@ h2 em, .claim em { font-style: normal; color: var(--accent); display: block; }
 .kreise .kl-l { text-anchor: end; }
 .kreise .kl-r { text-anchor: start; }
 .kreise .kl-ki { font-size: 22px; letter-spacing: .02em; }
-.kreise .trabant { transform-box: view-box; transform-origin: 280px 220px; pointer-events: none; }
-.kreise .trabant.laeuft { animation: trabant-umlauf 24s linear infinite; }
-@keyframes trabant-umlauf { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.kreise .trabant { pointer-events: none; }
 .orbit .kl-kreis { font-size: 12px; letter-spacing: .1em; }
 .orbit svg { max-width: 500px; }
 
@@ -203,7 +201,7 @@ h2 em, .claim em { font-style: normal; color: var(--accent); display: block; }
   .hero-grid, .about, .contact-inner { grid-template-columns: 1fr; }
   .kreise svg { max-width: 320px; }
   .orbit svg { max-width: 460px; }
-  .orbit text { font-size: 17px; }
+  .orbit text { font-size: 16px; }
   .orbit .kl-kreis { font-size: 14px; letter-spacing: .06em; }
   .kreise .kl-ki { font-size: 24px; }
   .stats, .offer, .audience { grid-template-columns: 1fr; }
@@ -245,8 +243,8 @@ h3 { letter-spacing: -0.01em; }
 .hero { position: relative; isolation: isolate; }
 .hero-visual { position: relative; }
 .hero-visual::before {
-  content: ""; position: absolute; inset: 8% 10%; z-index: -1; border-radius: 50%;
-  background: radial-gradient(circle, var(--pastel) 0%, rgb(230 241 251 / 0) 70%);
+  content: ""; position: absolute; inset: -12% 16%; z-index: -1; border-radius: 50%;
+  background: radial-gradient(closest-side, var(--pastel) 0%, rgb(230 241 251 / 0) 100%);
 }
 
 /* Buttons: Pfeil und Druck-Feedback */

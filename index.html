@@ -36,7 +36,7 @@
       setTimeout(function () { if (!d.classList.contains("anim-ready")) d.classList.remove("anim"); }, 3000);
     })(document.documentElement);
   </script>
-  <link rel="stylesheet" href="/assets/css/style.css?v=b359f10">
+  <link rel="stylesheet" href="/assets/css/style.css?v=4dbd23f">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"FABulous GmbH","url":"https://fabulous-consulting.ch","email":"flurina@fabulous-consulting.ch","telephone":"+41 77 459 26 56",
    "address":{"@type":"PostalAddress","streetAddress":"Lorrainestrasse 63","postalCode":"3014","addressLocality":"Bern","addressCountry":"CH"},
@@ -76,38 +76,44 @@
         <a class="btn" href="#kontakt">Erstgespräch vereinbaren</a><a class="btn btn-ghost" href="#angebot">Angebot ansehen</a>
       </div>
     </div>
-    <figure class="hero-visual kreise orbit" data-animation="dezent" aria-label="Grafik: KI als Schnittmenge von Mensch und Technologie, auf der Seite der Menschen «Menschen befähigen» und «KI sicher nutzen», auf der Seite der Technologie «Plan und Governance» und «Use Cases finden»">
-      <svg viewBox="0 0 560 440" role="img">
+    <figure class="hero-visual kreise orbit" data-animation="dezent" aria-label="Grafik: KI als Schnittmenge von Mensch und Technologie. Auf dem Kreis der Menschen liegen «Menschen befähigen» und «KI sicher nutzen», auf dem Kreis der Technologie «Plan und Governance» und «Use Cases finden»">
+      <svg viewBox="0 120 560 200" role="img">
         <defs>
           <clipPath id="clip-m"><circle cx="222" cy="220" r="90"/></clipPath>
         </defs>
         <circle class="impuls" cx="280" cy="220" r="30" fill="none" stroke="#4FA8D8" stroke-width="1.5" opacity="0"/>
-        <circle class="k k-o" data-k="o" pathLength="1" fill="none" stroke="#4FA8D8" stroke-opacity=".55" stroke-width="2" cx="280" cy="220" r="165"/>
         <circle class="mitte" fill="#E6F1FB" cx="338" cy="220" r="90" clip-path="url(#clip-m)"/>
         <circle class="k k-m" data-k="m" pathLength="1" fill="none" stroke="#0A2C5C" stroke-width="4" cx="222" cy="220" r="90"/>
         <circle class="k k-t" data-k="t" pathLength="1" fill="none" stroke="#4FA8D8" stroke-width="4" cx="338" cy="220" r="90"/>
         <text x="190" y="224" class="kl kl-kreis kl-m" fill="#0A2C5C" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">MENSCHEN</text>
         <text x="370" y="224" class="kl kl-kreis kl-t" fill="#2F8CC0" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">TECHNOLOGIE</text>
         <text x="280" y="228" class="kl kl-ki" fill="#0A2C5C" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700">KI</text>
-        <!-- Ebenen: weisse Füllung der Themen-Punkte, darüber der umlaufende Punkt, darüber die Ringe.
+        <!-- Die vier Themen liegen direkt auf den beiden Logo-Kreisen (unter 45°).
+             Ebenen: weisse Füllung der Themen-Punkte, darüber der umlaufende Punkt, darüber die Ringe.
              So läuft der Punkt hinter dem Ring durch und füllt dabei das Weiss im Ring aus. -->
-        <g class="knoten-fill" aria-hidden="true"><circle cx="163" cy="103" r="7" fill="#fff"/><circle cx="397" cy="103" r="7" fill="#fff"/><circle cx="397" cy="337" r="7" fill="#fff"/><circle cx="163" cy="337" r="7" fill="#fff"/></g>
-        <g class="trabant" aria-hidden="true"><circle cx="280" cy="55" r="6" fill="#0C6FA8"/></g>
-        <g class="kl knoten" data-k="o">
-          <circle cx="163" cy="103" r="7" fill="none" stroke="#0A2C5C" stroke-width="3"/>
-          <text class="kl-l kl-m" fill="#0A2C5C" text-anchor="end" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="145" y="83">MENSCHEN</tspan><tspan x="145" y="101">BEFÄHIGEN</tspan></text>
+        <g class="knoten-fill" aria-hidden="true"><circle cx="158.36" cy="156.36" r="7" fill="#fff"/><circle cx="401.64" cy="156.36" r="7" fill="#fff"/><circle cx="401.64" cy="283.64" r="7" fill="#fff"/><circle cx="158.36" cy="283.64" r="7" fill="#fff"/></g>
+        <!-- Zwei umlaufende Punkte, einer pro Kreis, beide gegen den Uhrzeigersinn und punktsymmetrisch:
+             der Punkt auf «Menschen» startet am oberen Schnittpunkt, der Punkt auf «Technologie» am unteren.
+             Pfade relativ zum Startpunkt, damit die Punkte ohne Animation ruhig an ihrem Platz stehen. -->
+        <g class="trabant" aria-hidden="true">
+          <circle cx="280" cy="151.18" r="6" fill="#0C6FA8"><animateMotion begin="indefinite" dur="16s" repeatCount="indefinite" path="M0,0 A90,90 0 1 0 0,137.64 A90,90 0 0 0 0,0 Z"/></circle>
+          <circle cx="280" cy="288.82" r="6" fill="#0C6FA8"><animateMotion begin="indefinite" dur="16s" repeatCount="indefinite" path="M0,0 A90,90 0 1 0 0,-137.64 A90,90 0 0 0 0,0 Z"/></circle>
         </g>
-        <g class="kl knoten" data-k="o">
-          <circle cx="397" cy="103" r="7" fill="none" stroke="#4FA8D8" stroke-width="3"/>
-          <text class="kl-r kl-t" fill="#2F8CC0" text-anchor="start" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="415" y="83">PLAN &amp;</tspan><tspan x="415" y="101">GOVERNANCE</tspan></text>
+        <g class="kl knoten" data-k="m">
+          <circle cx="158.36" cy="156.36" r="7" fill="none" stroke="#0A2C5C" stroke-width="3"/>
+          <text class="kl-l kl-m" fill="#0A2C5C" text-anchor="end" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="142" y="151">MENSCHEN</tspan><tspan x="142" y="169">BEFÄHIGEN</tspan></text>
         </g>
-        <g class="kl knoten" data-k="o">
-          <circle cx="397" cy="337" r="7" fill="none" stroke="#4FA8D8" stroke-width="3"/>
-          <text class="kl-r kl-t" fill="#2F8CC0" text-anchor="start" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="415" y="351">USE CASES</tspan><tspan x="415" y="369">FINDEN</tspan></text>
+        <g class="kl knoten" data-k="t">
+          <circle cx="401.64" cy="156.36" r="7" fill="none" stroke="#4FA8D8" stroke-width="3"/>
+          <text class="kl-r kl-t" fill="#2F8CC0" text-anchor="start" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="418" y="151">PLAN &amp;</tspan><tspan x="418" y="169">GOVERNANCE</tspan></text>
         </g>
-        <g class="kl knoten" data-k="o">
-          <circle cx="163" cy="337" r="7" fill="none" stroke="#0A2C5C" stroke-width="3"/>
-          <text class="kl-l kl-m" fill="#0A2C5C" text-anchor="end" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="145" y="351">KI SICHER</tspan><tspan x="145" y="369">NUTZEN</tspan></text>
+        <g class="kl knoten" data-k="t">
+          <circle cx="401.64" cy="283.64" r="7" fill="none" stroke="#4FA8D8" stroke-width="3"/>
+          <text class="kl-r kl-t" fill="#2F8CC0" text-anchor="start" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="418" y="279">USE CASES</tspan><tspan x="418" y="297">FINDEN</tspan></text>
+        </g>
+        <g class="kl knoten" data-k="m">
+          <circle cx="158.36" cy="283.64" r="7" fill="none" stroke="#0A2C5C" stroke-width="3"/>
+          <text class="kl-l kl-m" fill="#0A2C5C" text-anchor="end" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2"><tspan x="142" y="279">KI SICHER</tspan><tspan x="142" y="297">NUTZEN</tspan></text>
         </g>
       </svg>
     </figure>
@@ -454,6 +460,6 @@
     </div>
     <div class="wrap copyright">© 2026 FABulous GmbH. Alle Rechte vorbehalten.</div>
   </footer>
-  <script type="module" src="/assets/js/main.js?v=b359f10"></script>
+  <script type="module" src="/assets/js/main.js?v=4dbd23f"></script>
 </body>
 </html>
